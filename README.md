@@ -1,4 +1,5 @@
 # Day Document Generator
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/Day_Document_Generator?style=flat-square)](https://github.com/karitselmuthu/Day_Document_Generator/languages)
 
 **Intelligent S3-based document generation system with automatic versioning, daily churn simulation, and comprehensive state management.**
 
